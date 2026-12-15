@@ -1,0 +1,10 @@
+*.bdf filter=lfs diff=lfs merge=lfs -text
+*.html annex.largefiles=nothing
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+README* annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing
+.gitattributes annex.largefiles=nothing

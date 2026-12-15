@@ -1,0 +1,20 @@
+{
+  "TaskName": "pronationext",
+  "Manufacturer": "MioTracker",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1001.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1.826173826173826,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "TODO FIXME please complete this field",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 2,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "pronation with extended fingers"
+}

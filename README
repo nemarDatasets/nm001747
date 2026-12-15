@@ -1,0 +1,32 @@
+# Surface electromyography dataset from different movements of the hand using a portable and a non-portable device. — A Surface Electromyography (sEMG) database of hand movements.
+
+## Overview
+Converted from https://github.com/emoralesv/MuscleTracker-Hand-Movement commit f045f6e3a851b29ba0aadd4177fc3e3cb008b16c License CC0-1.0.
+Upstream contains surface EMG from right arm of healthy subjects performing five hand movements.
+- BIOPAC MP36: 30 subjects, 3 reps per movement, 445 files
+- MioTracker portable: 19 subjects, 4 reps per movement, 380 files
+Sampling 1001 Hz per Main.m fs=1001.
+Each raw txt has 2 EMG channels.
+
+BIDS mapping:
+- sub-01..sub-30 zero-padded distinct persons.
+- acq-biopac vs acq-miotracker for device.
+- task: pronationext, flexion, extension, pronationflex, relaxation from m1..m5.
+- run: repetition.
+
+Scope:
+- Converted: 445+380=825 BDF recordings.
+- Omitted: Data/Sampled (partitioned derivatives), Code/ Matlab, Additional information/Metadata.csv integrated into participants.tsv.
+
+Recording hours header-measured: 0.87210 h across 825 recordings, mean 3.81s.
+
+Channels: 2 EMG per file, units V in BDF, original Biopac V, MioTracker uV->V.
+
+License: CC0-1.0 upstream, retained.
+
+Ethics: No ethics approval statement was found in repository. README only states healthy subjects. EthicsApprovals left absent.
+
+No voice/audio archives, no OpenNeuro DOI, unique MD5 across paths verified.
+
+
+This study was conducted in accordance with the Declaration of Helsinki.

@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Initial BIDS conversion from emoralesv/MuscleTracker-Hand-Movement commit f045f6e3a851b29ba0aadd4177fc3e3cb008b16c, 1001 Hz sampling, 825 recordings, 30 subjects.
