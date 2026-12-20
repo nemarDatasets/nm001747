@@ -6,16 +6,19 @@
     "Morales-Vargas, E.",
     "emoralesv"
   ],
-  "License": "CC0",
+  "License": "CC0-1.0",
   "ReferencesAndLinks": [
-    "https://github.com/emoralesv/MuscleTracker-Hand-Movement"
+    "https://github.com/emoralesv/MuscleTracker-Hand-Movement",
+    "https://doi.org/10.1016/j.dib.2024.111079"
+  ],
+  "EthicsApprovals": [
+    "This research was carried out in accordance with the Declaration of Helsinki. The protocol (ID: 0013) was reviewed and approved by the Institutional Review Board of Centro de Retina Médica y Quirúrgica (Research ethics committee CONBIOETICA-14-CEI-0003-2019, Ethics committee 18 CI 14 120057), and informed consent was obtained from all subjects."
   ],
   "SourceDatasets": [
     {
-      "DOI": "https://github.com/emoralesv/MuscleTracker-Hand-Movement/tree/f045f6e3a851b29ba0aadd4177fc3e3cb008b16c",
       "URL": "https://github.com/emoralesv/MuscleTracker-Hand-Movement",
       "Version": "f045f6e3a851b29ba0aadd4177fc3e3cb008b16c"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
