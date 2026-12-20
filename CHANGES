@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+  - Removed the dangling processing-script pointer and documented the absence of event tables for single-trial BDF recordings.
+
 1.0.1	2026-12-20
   - Normalized CC0-1.0 licensing, added verified ethics approval and Data in Brief reference, corrected SourceDatasets provenance, and updated README layout and recording facts.
 

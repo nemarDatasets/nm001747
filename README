@@ -29,9 +29,11 @@ BIDS mapping:
         └── *_channels.tsv
 ```
 
-Each subject directory contains one scans table and an `emg/` directory. The `emg/` directory contains the BDF recording and its JSON sidecar and channels table for each recording. There are no `code/` or `sourcedata/` directories in this dataset.
+Each subject directory contains one scans table and an `emg/` directory. The `emg/` directory contains the BDF recording and its JSON sidecar and channels table for each recording. There are no processing scripts or source archives in this dataset.
 
 Recording hours header-measured: 0.87210 h across 825 recordings, mean 3.81s.
+
+There are no `*_events.tsv` event tables in this dataset because each BDF file represents a single trial recording (~3.8s) without internal stimulus/event markers.
 
 Channels are 2 EMG per recording, in V. BIOPAC values were retained in V; MioTracker values were converted from µV to V.
 
