@@ -1,7 +1,11 @@
-# Surface electromyography dataset from different movements of the hand using a portable and a non-portable device. — A Surface Electromyography (sEMG) database of hand movements.
+# MuscleTracker-Hand-Movement
+
+Surface electromyography dataset from different movements of the hand using a portable and a non-portable device. — A Surface Electromyography (sEMG) database of hand movements.
 
 ## Overview
 This dataset contains surface EMG recordings from the right arm of 30 subjects performing five hand movements. It has 825 BDF recordings in total: 445 BIOPAC MP36 recordings and 380 MioTracker portable recordings. Every recording has exactly 2 EMG channels sampled at 1001 Hz.
+
+Dataset counts: 30 subjects, 0 BIDS sessions (there are no `ses-*` directories), 825 recordings, 1,650 EMG channels, and a 1001 Hz sampling frequency.
 
 The BIDS conversion was made from the upstream repository at https://github.com/emoralesv/MuscleTracker-Hand-Movement, commit f045f6e3a851b29ba0aadd4177fc3e3cb008b16c. The dataset is licensed CC0-1.0.
 
@@ -21,7 +25,7 @@ BIDS mapping:
 ├── CHANGES
 ├── LICENSE
 ├── README
-└── sub-01/ ... sub-30/
+└── sub-01/ ... sub-30/ (30 subjects; no ses-* session directories)
     ├── sub-XX_scans.tsv
     └── emg/
         ├── *_emg.bdf

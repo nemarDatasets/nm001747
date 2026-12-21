@@ -1,3 +1,6 @@
+1.0.3	2026-12-21
+  - Aligned the dataset Name with the declared GitHub repository: MuscleTracker-Hand-Movement.
+
 1.0.2	2026-12-20
   - Removed the dangling processing-script pointer and documented the absence of event tables for single-trial BDF recordings.
 
