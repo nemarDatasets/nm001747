@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+  - Consolidated the complete dataset documentation in the single root README and recorded verified dataset counts and sampling frequency.
+
 1.0.3	2026-12-21
   - Aligned the dataset Name with the declared GitHub repository: MuscleTracker-Hand-Movement.
 
