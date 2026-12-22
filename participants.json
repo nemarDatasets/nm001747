@@ -12,5 +12,28 @@
       "M": "Male",
       "F": "Female"
     }
+  },
+  "physical_activity": {
+    "Description": "Self-reported physical activity status from Metadata.csv / Table 2 of Fuentes-Aguilar et al. (2024)",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "arm_length_cm": {
+    "Description": "Right arm length measured by a certified ISAK professional (available for MioTracker participants sub-01 through sub-19; n/a for sub-20 through sub-30)",
+    "Units": "cm"
+  },
+  "forearm_length_cm": {
+    "Description": "Right forearm length measured by a certified ISAK professional (available for MioTracker participants sub-01 through sub-19; n/a for sub-20 through sub-30)",
+    "Units": "cm"
+  },
+  "wrist_diameter_cm": {
+    "Description": "Right wrist diameter measured by a certified ISAK professional (available for MioTracker participants sub-01 through sub-19; n/a for sub-20 through sub-30)",
+    "Units": "cm"
+  },
+  "arm_diameter_cm": {
+    "Description": "Right arm diameter measured by a certified ISAK professional (available for MioTracker participants sub-01 through sub-19; n/a for sub-20 through sub-30)",
+    "Units": "cm"
   }
 }

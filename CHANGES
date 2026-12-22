@@ -1,3 +1,6 @@
+1.0.6	2026-12-22
+  - Defined all eight participants.tsv columns in participants.json (physical_activity levels 0/1 and anthropometric units in cm) and documented participant metadata coverage in README.
+
 1.0.5	2026-12-22
   - Matched the upstream dataset title, credited the Data in Brief authors, completed EMG placement descriptions, and reconciled upstream study coverage with the released 30-subject archive.
 
