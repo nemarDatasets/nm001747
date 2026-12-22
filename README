@@ -4,7 +4,7 @@ Surface EMG recordings of five hand movements using BIOPAC MP36 and MioTracker d
 
 ## Overview
 
-The peer-reviewed *Data in Brief* report (Fuentes-Aguilar et al., 2024) documents 49 final subjects (ages 18–37) in the released archive: 30 BIOPAC MP36 subjects (`sub-01` through `sub-30`) and 19 MioTracker subjects (`sub-31` through `sub-49`). The GitHub overview mentions 58 subjects without specifying the per-cohort quality exclusions; the released dataset contains 49 subjects and 825 recordings.
+The peer-reviewed *Data in Brief* report (Fuentes-Aguilar et al., 2024) documents 49 final subjects (ages 18–37) in the released archive: 30 BIOPAC MP36 subjects (`sub-01` through `sub-30`) and 19 MioTracker subjects (`sub-31` through `sub-49`). The upstream GitHub overview states 58 subjects; the *Data in Brief* article reports 52 acquired subjects (30 BIOPAC MP36 and 22 MioTracker) and 49 retained after three MioTracker quality exclusions, and does not explain the 58 figure. The released dataset contains 49 subjects and 825 recordings.
 
 The 30 BIOPAC subjects contribute 445 recordings: `sub-01` through `sub-29` have 15 each and `sub-30` has 10 after one discarded repetition. The 19 MioTracker subjects contribute 380 recordings, 20 each, remaining from 22 acquired subjects after 3 quality exclusions. The five movements are extension, flexion, pronation with extended fingers, pronation with flexed fingers, and relaxation.
 
