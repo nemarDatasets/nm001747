@@ -1,10 +1,12 @@
 {
-  "Name": "MuscleTracker-Hand-Movement",
+  "Name": "emoralesv/MuscleTracker-Hand-Movement",
   "BIDSVersion": "1.10.1",
   "DatasetType": "raw",
   "Authors": [
-    "Morales-Vargas, E.",
-    "emoralesv"
+    "Rita Q. Fuentes-Aguilar",
+    "Dusthon Llorente-Vidrio",
+    "Leobardo Campos-Macias",
+    "Eduardo Morales-Vargas"
   ],
   "License": "CC0-1.0",
   "ReferencesAndLinks": [
@@ -20,5 +22,5 @@
       "Version": "f045f6e3a851b29ba0aadd4177fc3e3cb008b16c"
     }
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }

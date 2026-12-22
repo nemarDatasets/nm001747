@@ -9,7 +9,7 @@
   "EMGReference": "n/a",
   "EMGGround": "n/a",
   "EMGPlacementScheme": "Other",
-  "EMGPlacementSchemeDescription": "TODO FIXME please complete this field",
+  "EMGPlacementSchemeDescription": "Equidistant right mid-forearm surface EMG placement: channel 1 over the wrist extensor muscles and channel 2 over the wrist flexor muscles (Fuentes-Aguilar et al., 2024).",
   "EEGChannelCount": 0,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,

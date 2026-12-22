@@ -1,3 +1,6 @@
+1.0.5	2026-12-22
+  - Matched the upstream dataset title, credited the Data in Brief authors, completed EMG placement descriptions, and reconciled upstream study coverage with the released 30-subject archive.
+
 1.0.4	2026-12-21
   - Consolidated the complete dataset documentation in the single root README and recorded verified dataset counts and sampling frequency.
 
