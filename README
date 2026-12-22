@@ -1,21 +1,18 @@
 # emoralesv/MuscleTracker-Hand-Movement
 
-Surface electromyography dataset from different movements of the hand using a portable and a non-portable device. — A Surface Electromyography (sEMG) database of hand movements.
+Surface EMG recordings of five hand movements using BIOPAC MP36 and MioTracker devices from 49 healthy participants.
 
 ## Overview
-The upstream GitHub README describes 58 subjects in the study overview. The released data archive and converted BIDS release contain surface EMG recordings from the right arm of 30 subjects (`sub-01` through `sub-30`) performing five hand movements. The archive has 825 single-trial BDF recordings in total: 445 BIOPAC MP36 recordings and 380 MioTracker portable recordings. Every recording has exactly 2 EMG channels sampled at 1001.0 Hz, for 0.8721 h total.
 
-- `participants.tsv` / `participants.json` record `physical_activity` (`0` = No, `1` = Yes) and ISAK anthropometric measurements (`arm_length_cm`, `forearm_length_cm`, `wrist_diameter_cm`, `arm_diameter_cm` in `cm`) populated from `Metadata.csv` for `sub-01` through `sub-19` (MioTracker subjects) and `n/a` for `sub-20` through `sub-30` (BIOPAC-only subjects). Fuentes-Aguilar et al. (2024) reports 49 subjects total (`30` BIOPAC + `19` MioTracker), while the GitHub overview mentions 58 subjects; in this BIDS conversion, `sub-01` through `sub-19` hold both BIOPAC and MioTracker recordings (`445` BIOPAC + `380` MioTracker = `825` BDFs across `30` `sub-*` folders).
+The peer-reviewed *Data in Brief* report (Fuentes-Aguilar et al., 2024) documents 49 final subjects (ages 18–37) in the released archive: 30 BIOPAC MP36 subjects (`sub-01` through `sub-30`) and 19 MioTracker subjects (`sub-31` through `sub-49`). The GitHub overview mentions 58 subjects without specifying the per-cohort quality exclusions; the released dataset contains 49 subjects and 825 recordings.
 
-Dataset counts: exactly 30 subjects, 0 BIDS sessions (there are no `ses-*` directories), 825 recordings, and 1,650 channel rows across files. Every recording has 2 channels (`channel_counts=[2]`), and the sampling frequency is 1001.0 Hz.
+The 30 BIOPAC subjects contribute 445 recordings: `sub-01` through `sub-29` have 15 each and `sub-30` has 10 after one discarded repetition. The 19 MioTracker subjects contribute 380 recordings, 20 each, remaining from 22 acquired subjects after 3 quality exclusions. The five movements are extension, flexion, pronation with extended fingers, pronation with flexed fingers, and relaxation.
+
+`Metadata.csv` contains independent MioTracker participant IDs 1–19, mapped to `sub-31` through `sub-49`; BIOPAC participants `sub-01` through `sub-30` therefore have `n/a` anthropometrics. This follows the *Data in Brief* Limitations statement that anthropometric measurements were only available for subjects recorded with MuscleTracker/MioTracker (PMC11648142).
+
+Dataset counts: exactly 49 subjects (`sub-01` through `sub-49`), 0 BIDS sessions, 825 BDF recordings, and 1,650 channel rows. Every recording has 2 channels (`channel_counts=[2]`), the sampling frequency is 1001.0 Hz, and total recording time is 0.8721 h.
 
 The BIDS conversion was made from the upstream repository at https://github.com/emoralesv/MuscleTracker-Hand-Movement, commit f045f6e3a851b29ba0aadd4177fc3e3cb008b16c. The dataset is licensed CC0-1.0.
-
-BIDS mapping:
-- sub-01..sub-30 zero-padded distinct persons.
-- acq-biopac vs acq-miotracker for device.
-- task: pronationext, flexion, extension, pronationflex, relaxation from m1..m5.
-- run: repetition.
 
 ## Directory layout
 
@@ -27,7 +24,7 @@ BIDS mapping:
 ├── CHANGES
 ├── LICENSE
 ├── README
-└── sub-01/ through sub-30/ (30 subjects; no ses-* session directories)
+└── sub-01/ through sub-49/ (49 subjects; no ses-* session directories)
     ├── sub-XX_scans.tsv
     └── emg/
         ├── *_emg.bdf

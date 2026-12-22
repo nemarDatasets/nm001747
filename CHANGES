@@ -1,3 +1,6 @@
+1.0.7	2026-12-22
+  - Separated the 19 MioTracker participants into sub-31 through sub-49, updated scans.tsv, participants.tsv, and participants.json, and reconciled subject counts in README.
+
 1.0.6	2026-12-22
   - Defined all eight participants.tsv columns in participants.json (physical_activity levels 0/1 and anthropometric units in cm) and documented participant metadata coverage in README.
 

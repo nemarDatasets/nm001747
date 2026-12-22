@@ -1,39 +1,10 @@
 {
-  "participant_id": {
-    "Description": "Participant identifier"
-  },
-  "age": {
-    "Description": "Age in years",
-    "Units": "years"
-  },
-  "sex": {
-    "Description": "Sex",
-    "Levels": {
-      "M": "Male",
-      "F": "Female"
-    }
-  },
-  "physical_activity": {
-    "Description": "Self-reported physical activity status from Metadata.csv / Table 2 of Fuentes-Aguilar et al. (2024)",
-    "Levels": {
-      "0": "No",
-      "1": "Yes"
-    }
-  },
-  "arm_length_cm": {
-    "Description": "Right arm length measured by a certified ISAK professional (available for MioTracker participants sub-01 through sub-19; n/a for sub-20 through sub-30)",
-    "Units": "cm"
-  },
-  "forearm_length_cm": {
-    "Description": "Right forearm length measured by a certified ISAK professional (available for MioTracker participants sub-01 through sub-19; n/a for sub-20 through sub-30)",
-    "Units": "cm"
-  },
-  "wrist_diameter_cm": {
-    "Description": "Right wrist diameter measured by a certified ISAK professional (available for MioTracker participants sub-01 through sub-19; n/a for sub-20 through sub-30)",
-    "Units": "cm"
-  },
-  "arm_diameter_cm": {
-    "Description": "Right arm diameter measured by a certified ISAK professional (available for MioTracker participants sub-01 through sub-19; n/a for sub-20 through sub-30)",
-    "Units": "cm"
-  }
+  "participant_id": {"Description": "Participant identifier"},
+  "age": {"Description": "Age in years from Additional information/Metadata.csv for MioTracker participants sub-31 through sub-49; n/a for BIOPAC participants sub-01 through sub-30 (PMC11648142, Limitations).", "Units": "years"},
+  "sex": {"Description": "Sex from Additional information/Metadata.csv for MioTracker participants sub-31 through sub-49; n/a for BIOPAC participants sub-01 through sub-30 (PMC11648142, Limitations).", "Levels": {"M": "Male", "F": "Female"}},
+  "physical_activity": {"Description": "Self-reported physical activity from Additional information/Metadata.csv for MioTracker participants sub-31 through sub-49; n/a for BIOPAC participants sub-01 through sub-30 (PMC11648142, Limitations).", "Levels": {"0": "No", "1": "Yes"}},
+  "arm_length_cm": {"Description": "Right arm length measured by a certified ISAK professional, from Additional information/Metadata.csv for MioTracker participants sub-31 through sub-49; n/a for BIOPAC participants sub-01 through sub-30 (PMC11648142, Limitations).", "Units": "cm"},
+  "forearm_length_cm": {"Description": "Right forearm length measured by a certified ISAK professional, from Additional information/Metadata.csv for MioTracker participants sub-31 through sub-49; n/a for BIOPAC participants sub-01 through sub-30 (PMC11648142, Limitations).", "Units": "cm"},
+  "wrist_diameter_cm": {"Description": "Right wrist diameter measured by a certified ISAK professional, from Additional information/Metadata.csv for MioTracker participants sub-31 through sub-49; n/a for BIOPAC participants sub-01 through sub-30 (PMC11648142, Limitations).", "Units": "cm"},
+  "arm_diameter_cm": {"Description": "Right arm diameter measured by a certified ISAK professional, from Additional information/Metadata.csv for MioTracker participants sub-31 through sub-49; n/a for BIOPAC participants sub-01 through sub-30 (PMC11648142, Limitations).", "Units": "cm"}
 }
